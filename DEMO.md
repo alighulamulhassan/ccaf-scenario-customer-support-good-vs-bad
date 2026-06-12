@@ -5,10 +5,10 @@ agent. Open **two terminals** side by side:
 
 ```bash
 # Terminal A — the correct implementation
-cd ~/cca-f-customer-support-demo && npm run good
+npm run good
 
 # Terminal B — the anti-pattern implementation
-cd ~/cca-f-customer-support-demo && npm run bad
+npm run bad
 ```
 
 Type the SAME customer message into both and let the audience watch the `[internals]`
